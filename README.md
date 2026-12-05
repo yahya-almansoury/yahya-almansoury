@@ -1,16 +1,13 @@
-## Hi there 👋
+# Dr. Yahya Almansoury
 
-<!--
-**yahya-almansoury/yahya-almansoury** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Physician and novelist.
 
-Here are some ideas to get you started:
+- Lecturer in internal medicine and gastroenterology
+- I write Arabic medical content and thriller fiction
+- I make Arabic educational videos on YouTube
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Find me
+
+- LinkedIn: https://www.linkedin.com/in/yahyaalmansoury
+- Google Scholar: https://scholar.google.com/citations?user=qUL7McEAAAAJ
+- X: https://x.com/Almansoury87
